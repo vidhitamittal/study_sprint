@@ -16,7 +16,7 @@ OUTPUT_COST_PER_1M = 0.40
 CONFIGS = [
     {"name": "Baseline (Full PDF)", "mode": "full"},
     {"name": "Small (500 / 100, k=4)", "mode": "chunk", "chunk_size": 500, "overlap": 100, "top_k": 4},
-    {"name": "Medium (1000 / 200, k=3)", "mode": "chunk", "chunk_size": 1000, "overlap": 200, "top_k": 3},
+    {"name": "Medium (1000 / 200, wk=3)", "mode": "chunk", "chunk_size": 1000, "overlap": 200, "top_k": 3},
     {"name": "Large (2000 / 250, k=2)", "mode": "chunk", "chunk_size": 2000, "overlap": 250, "top_k": 2},
 ]
 
