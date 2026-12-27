@@ -1,0 +1,152 @@
+[
+  {
+    "id": "q01",
+    "question": "Who developed the Model Human Processor and in what year?",
+    "expected_keywords": ["Card", "Moran", "Newell", "1983"],
+    "expected_page": 8
+  },
+  {
+    "id": "q02",
+    "question": "What are the three main processors in the Model Human Processor?",
+    "expected_keywords": ["Perceptual", "Motor", "Cognitive"],
+    "expected_page": 8
+  },
+  {
+    "id": "q03",
+    "question": "How do the sensory buffers feed into working memory in the Model Human Processor?",
+    "expected_keywords": ["Visual Image Store", "Auditory Image Store"],
+    "expected_page": 8
+  },
+  {
+    "id": "q04",
+    "question": "When is the human processor serial versus parallel?",
+    "expected_keywords": ["serial in action", "parallel in recognition"],
+    "expected_page": 9
+  },
+  {
+    "id": "q05",
+    "question": "What is the approximate cycle time of processors in the Model Human Processor?",
+    "expected_keywords": ["100", "200ms"],
+    "expected_page": 9
+  },
+  {
+    "id": "q06",
+    "question": "What are the key parameters that characterize memories in the Model Human Processor?",
+    "expected_keywords": ["capacity", "decay time", "type"],
+    "expected_page": 9
+  },
+  {
+    "id": "q07",
+    "question": "What is the capacity of working memory according to the slides?",
+    "expected_keywords": ["chunks", "short-term", "7"],
+    "expected_page": 10
+  },
+  {
+    "id": "q08",
+    "question": "What are the approximate access time and decay time for working memory?",
+    "expected_keywords": ["70ms", "200 ms"],
+    "expected_page": 10
+  },
+  {
+    "id": "q09",
+    "question": "How does long-term memory compare to working memory in terms of capacity, access time, and decay?",
+    "expected_keywords": ["unlimited", "100 ms", "little decay"],
+    "expected_page": 10
+  },
+  {
+    "id": "q10",
+    "question": "How does the Recognize-Act Cycle of the Cognitive Processor work?",
+    "expected_keywords": ["working memory", "long-term memory", "associatively linked"],
+    "expected_page": 11
+  },
+  {
+    "id": "q11",
+    "question": "What does the Discrimination Principle state about memory retrieval?",
+    "expected_keywords": ["retrieval cues", "candidates", "interference"],
+    "expected_page": 11
+  },
+  {
+    "id": "q12",
+    "question": "Which two theories are commonly used by designers when talking about mental models?",
+    "expected_keywords": ["Seven Stages of Action", "Norman", "Hassenzahl"],
+    "expected_page": 13
+  },
+  {
+    "id": "q13",
+    "question": "What are the three high-level stages in Norman's Seven Stages of Action?",
+    "expected_keywords": ["Goal formation", "Execution", "Evaluation"],
+    "expected_page": 14
+  },
+  {
+    "id": "q14",
+    "question": "Which steps in the Seven Stages of Action make up the Execution stage?",
+    "expected_keywords": ["unordered tasks", "action sequence", "Executing"],
+    "expected_page": 14
+  },
+  {
+    "id": "q15",
+    "question": "When does a Gulf of Evaluation exist?",
+    "expected_keywords": ["evaluation stage", "steps 5 to 7", "trouble"],
+    "expected_page": 15
+  },
+  {
+    "id": "q16",
+    "question": "When does a Gulf of Execution exist?",
+    "expected_keywords": ["execution stage", "steps 2 to 4", "trouble"],
+    "expected_page": 15
+  },
+  {
+    "id": "q17",
+    "question": "What causes user misconceptions according to the slides?",
+    "expected_keywords": ["user's model", "differs", "actually works"],
+    "expected_page": 16
+  },
+  {
+    "id": "q18",
+    "question": "What are three characteristics of mental models noted in the slides?",
+    "expected_keywords": ["Incomplete", "Constantly evolving", "if-then-else"],
+    "expected_page": 17
+  },
+  {
+    "id": "q19",
+    "question": "How do Johnson and Henderson (2002) define a conceptual model?",
+    "expected_keywords": ["high-level description", "organized", "operates"],
+    "expected_page": 19
+  },
+  {
+    "id": "q20",
+    "question": "What are the four main components that make up a conceptual model?",
+    "expected_keywords": ["Metaphors", "Concepts", "Relationships", "Mappings"],
+    "expected_page": 20
+  },
+  {
+    "id": "q21",
+    "question": "What are the three reasons for using metaphors in interface design?",
+    "expected_keywords": ["conceptualizing", "interface level", "visualizing"],
+    "expected_page": 27
+  },
+  {
+    "id": "q22",
+    "question": "How is an affordance defined in the design principles slide?",
+    "expected_keywords": ["properties of an object", "capabilities of the agent", "used"],
+    "expected_page": 32
+  },
+  {
+    "id": "q23",
+    "question": "How does Norman (2013) define a signifier?",
+    "expected_keywords": ["perceivable indicator", "appropriate behavior"],
+    "expected_page": 32
+  },
+  {
+    "id": "q24",
+    "question": "What is the difference between visibility and feedback in interface design?",
+    "expected_keywords": ["perceive", "system status", "after an action"],
+    "expected_page": 32
+  },
+  {
+    "id": "q25",
+    "question": "What is the transfer effect in design principles?",
+    "expected_keywords": ["knowledge acquired earlier", "learn", "another context"],
+    "expected_page": 32
+  }
+]
