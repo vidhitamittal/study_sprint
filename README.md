@@ -37,6 +37,23 @@
 - Upload a PDF of your notes OR paste your text into the box.
 - Click Generate Study Guide.
 - Review your guide on-screen and click Download Guide as PDF to save it.
+
+## RAG Evaluation & Chunking Benchmark
+Benchmarked 3 chunking + top-k retrieval strategies against the full-document baseline across 25 QA pairs from a 33-page HCI lecture deck (`06_Cognition.pdf`, 8,133 extracted characters) using `eval/run_eval.py`.
+
+| Strategy | Grounding Recall | Avg Retrieval (ms) | Avg Tokens / Query | Est. Cost / Query |
+| :--- | :---: | :---: | :---: | :---: |
+| Baseline (Full PDF) | 87.5% | 0.01 | 2,206 | $0.000266 |
+| Small (500 / 100, k=4) | 81.9% | 1.54 | 676 | $0.000113 |
+| Medium (1000 / 200, k=3) | 80.6% | 1.79 | 922 | $0.000137 |
+| Large (2000 / 250, k=2) | 87.5% | 1.63 | 1,139 | $0.000159 |
+
+**Key Takeaways:**
+- **Zero accuracy loss:** `Large (2000 / 250, k=2)` matched the full-PDF baseline (**87.5% recall**) while cutting average token usage by **48.4%** (2,206 → 1,139 tokens) and estimated API cost by **40.2%**.
+- **Maximum savings:** `Small (500 / 100, k=4)` reduced token usage by **69.4%** with only a 5.6% drop in recall.
+- **Negligible overhead:** Retrieval adds under **1.8 ms** per query.
+
+
 ### 🤝 Contributing
 - Found a bug? Have a feature idea? Feel free to open an issue or submit a pull request!
 
